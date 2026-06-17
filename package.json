@@ -1,0 +1,24 @@
+{
+  "name": "sql-demo",
+  "version": "1.0.0",
+  "description": "Simple SQLite books-only demo for SQL students",
+  "main": "scripts/init-db.js",
+  "scripts": {
+    "db:init": "node scripts/init-db.js",
+    "db:seed": "node scripts/seed-db.js",
+    "db:queries": "node scripts/query-db.js",
+    "db:reset": "node scripts/reset-db.js",
+    "db:setup": "npm run db:init && npm run db:seed"
+  },
+  "keywords": [
+    "sqlite",
+    "sql",
+    "education"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "dotenv": "^17.4.2"
+  }
+}
